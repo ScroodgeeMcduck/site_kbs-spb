@@ -1,0 +1,457 @@
+/* Calculator Section Styles */
+calculator-sector {
+  display: block;
+  background-color: var(--bg-primary);
+  padding: 80px 0;
+  position: relative;
+}
+
+.calculator-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.calculator-title {
+  text-align: center;
+  font-size: calc(var(--index) * 1.5);
+  color: var(--text-primary);
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Progress Steps */
+.calculator-progress {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.progress-step {
+  text-align: center;
+  flex: 1;
+  position: relative;
+  z-index: 2;
+}
+
+.progress-number {
+  width: 40px;
+  height: 40px;
+  background: var(--bg-tertiary);
+  border: 2px solid var(--accent-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+  color: var(--text-secondary);
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.progress-step.active .progress-number {
+  background: var(--accent-color);
+  color: var(--bg-primary);
+  border-color: var(--accent-color);
+}
+
+.progress-step.completed .progress-number {
+  background: var(--accent-color-dark);
+  color: var(--text-primary);
+}
+
+.progress-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px; /* Уменьшил межбуквенное расстояние */
+  font-family: Arial, sans-serif; /* Изменил шрифт */
+}
+
+.progress-step.active .progress-label {
+  color: var(--accent-color);
+}
+
+/* Progress Line */
+.calculator-progress::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--bg-tertiary);
+  z-index: 1;
+}
+
+/* Calculator Form */
+.calculator-form {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 40px;
+  backdrop-filter: blur(10px);
+}
+
+.form-step {
+  display: none;
+}
+
+.form-step.active {
+  display: block;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.step-title {
+  font-size: 20px;
+  color: var(--accent-color);
+  margin-bottom: 25px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Form Elements */
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-label {
+  display: block;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.radio-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: Arial, sans-serif; /* Изменил шрифт */
+  letter-spacing: 0.3px; /* Уменьшил межбуквенное расстояние */
+}
+
+.radio-label:hover {
+  border-color: var(--accent-color);
+  color: var(--text-primary);
+}
+
+.radio-label input[type="radio"] {
+  margin-right: 10px;
+}
+
+.radio-label input[type="radio"]:checked + span {
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+.checkbox-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 12px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: Arial, sans-serif; /* Изменил шрифт */
+  letter-spacing: 0.3px; /* Уменьшил межбуквенное расстояние */
+}
+
+.checkbox-label input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.checkbox-label:hover {
+  color: var(--text-primary);
+}
+
+/* Parameters Table */
+.parameters-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.parameters-table th {
+  background: rgba(201, 168, 107, 0.2);
+  color: var(--accent-color);
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.parameters-table td {
+  padding: 12px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.parameter-input {
+  width: 100%;
+  background: transparent;
+  border: 1px solid var(--bg-tertiary);
+  border-radius: 5px;
+  padding: 8px 12px;
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.parameter-input:focus {
+  outline: none;
+  border-color: var(--accent-color);
+}
+
+.add-parameter-btn {
+  background: var(--accent-gradient);
+  color: var(--bg-primary);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+  font-family: Arial, sans-serif; /* Изменил шрифт */
+  letter-spacing: 0.5px; /* Уменьшил межбуквенное расстояние */
+}
+
+.add-parameter-btn:hover {
+  background: linear-gradient(
+    135deg,
+    var(--accent-color-dark),
+    var(--accent-color)
+  );
+}
+
+/* Contact Form */
+.contact-input {
+  width: 100%;
+  background: var(--card-bg);
+  border: 1px solid var(--bg-tertiary);
+  border-radius: 5px;
+  padding: 12px 15px;
+  color: var(--text-primary);
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.contact-input:focus {
+  outline: none;
+  border-color: var(--accent-color);
+}
+
+.phone-input {
+  display: flex;
+  align-items: stretch;
+}
+
+.phone-code {
+  width: 70px;
+  background: rgba(201, 168, 107, 0.2);
+  border: 1px solid var(--bg-tertiary);
+  border-right: none;
+  border-radius: 5px 0 0 5px;
+  padding: 12px;
+  color: var(--accent-color);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.phone-number {
+  flex: 1;
+  border-radius: 0 5px 5px 0;
+  border-left: none;
+}
+
+/* Выпадающий список кодов стран */
+.phone-code-select {
+  width: 85px;
+  background: rgba(201, 168, 107, 0.2);
+  border: 1px solid var(--bg-tertiary);
+  border-right: none;
+  border-radius: 5px 0 0 5px;
+  padding: 12px 8px;
+  color: var(--accent-color);
+  font-weight: 600;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23C9A86B'%3e%3cpath d='M7 10l5 5 5-5z'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 16px;
+  padding-right: 30px;
+  cursor: pointer;
+  height: 42px;
+}
+
+.phone-code-select option {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  padding: 8px;
+}
+
+.phone-code-select:focus {
+  outline: none;
+  border-color: var(--accent-color);
+}
+
+/* Navigation Buttons */
+.form-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  gap: 15px;
+}
+
+.nav-btn {
+  padding: 12px 25px;
+  border: 2px solid var(--accent-color);
+  border-radius: 25px;
+  background: transparent;
+  color: var(--accent-color);
+  cursor: pointer;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  font-family: Arial, sans-serif;
+  letter-spacing: 0.8px;
+}
+
+.nav-btn:hover {
+  background: var(--accent-color);
+  color: var(--bg-primary);
+}
+
+.nav-btn.next {
+  background: var(--accent-color);
+  color: var(--bg-primary);
+}
+
+.nav-btn.next:hover {
+  background: var(--accent-color-dark);
+  border-color: var(--accent-color-dark);
+}
+
+.nav-btn.send {
+  background: #25d366;
+  border-color: #25d366;
+  color: var(--text-primary);
+}
+
+.nav-btn.send:hover {
+  background: #128c7e;
+  border-color: #128c7e;
+}
+
+.nav-btn.email {
+  background: #ea4335;
+  border-color: #ea4335;
+  color: var(--text-primary);
+}
+
+.nav-btn.email:hover {
+  background: #d14836;
+  border-color: #d14836;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .calculator-form {
+    padding: 25px;
+  }
+
+  .radio-group {
+    grid-template-columns: 1fr;
+  }
+
+  .checkbox-group {
+    grid-template-columns: 1fr;
+  }
+
+  .form-navigation {
+    flex-direction: column;
+  }
+
+  .nav-btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  /* Скрываем шаги прогресса на мобильных */
+  .calculator-progress {
+    display: none;
+  }
+
+  .phone-code-select {
+    width: 75px;
+    padding: 10px 6px;
+    padding-right: 25px;
+    background-size: 14px;
+    background-position: right 6px center;
+    font-size: 13px;
+  }
+
+  .phone-code-select option {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .calculator-progress {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .progress-step {
+    flex: none;
+    width: 45%;
+  }
+
+  .parameters-table {
+    font-size: 12px;
+  }
+
+  .parameter-input {
+    padding: 6px 8px;
+  }
+
+  .phone-code-select {
+    width: 70px;
+    padding: 8px 5px;
+    padding-right: 22px;
+    font-size: 12px;
+  }
+
+  .phone-number {
+    font-size: 13px;
+  }
+}

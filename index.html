@@ -1,0 +1,1639 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>КБС - Алмазное бурение и резка</title>
+    <link rel="icon" href="img/logo.png" type="image/png" />
+
+    <link rel="stylesheet" href="libs\swiper\swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css\header.css" />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css\hero-sector.css" />
+    <link rel="stylesheet" href="css\benefits-sector.css" />
+    <link rel="stylesheet" href="css\process-sector.css" />
+    <link rel="stylesheet" href="css\calculator-sector.css" />
+    <script src="libs/gsap/gsap.min.js" defer></script>
+    <script src="libs\swiper\swiper-bundle.min.js" defer></script>
+    <script src="js\app.js" defer></script>
+    <script src="js\calculator.js" defer></script>
+    <link rel="stylesheet" href="css\about-sector.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/faq-sector.css" />
+    <link rel="stylesheet" href="css/contacts-sector.css" />
+    <link rel="stylesheet" href="css/portfolio-sector.css" />
+    <script src="js\portfolio-slider.js" defer></script>
+    <script src="js/footer-sector.js" defer></script>
+    <link rel="stylesheet" href="css/footer-sector.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <div class="theme-switcher">
+            <i class="fas fa-moon theme-toggle-icon"></i>
+            <div
+              class="theme-toggle"
+              id="themeToggle"
+              title="Сменить тему"
+            ></div>
+          </div>
+
+          <div class="logo">
+            <a href="#hero">
+              <img src="img/Logo & Name.png" alt="Логотип" />
+            </a>
+          </div>
+
+          <nav class="nav">
+            <ul class="nav-panel">
+              <li><a href="#about">О нас</a></li>
+              <li><a href="#process">Процесс работы</a></li>
+              <li><a href="#portfolio">Портфолио</a></li>
+              <li><a href="#calculator">Калькулятор</a></li>
+              <li><a href="#contacts">Контакты</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-contact">
+            <a href="tel:+79990266696" class="phone-number">
+              <i class="fas fa-phone phone-icon"></i>
+              +7 (999) 026-66-96
+            </a>
+          </div>
+
+          <button class="burger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Мобильное меню -->
+      <div class="mobile-nav">
+        <ul class="mobile-nav-panel">
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#process">Процесс работы</a></li>
+          <li><a href="#portfolio">Наши работы</a></li>
+          <li><a href="#calculator">Калькулятор</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+
+        <div class="mobile-contact">
+          <a href="tel:+79990266696" class="phone-number">
+            <i class="fas fa-phone phone-icon"></i>
+            +7 (999) 026-66-96
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section id="hero">
+      <hero-sector>
+        <div class="swiper slider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide slide">
+              <div class="slide__content">
+                <h2>Мокрое алмазное бурение</h2>
+                <p>Бурение с водой без пыли</p>
+                <button class="order-btn">Заказать</button>
+              </div>
+            </div>
+
+            <div class="swiper-slide slide">
+              <div class="slide__content">
+                <h2>Сухое алмазное бурение</h2>
+                <p>Бурение с пылесосом без пыли и грязи</p>
+                <button class="order-btn">Заказать</button>
+              </div>
+            </div>
+
+            <div class="swiper-slide slide">
+              <div class="slide__content">
+                <h2>Алмазная резка</h2>
+                <p>Усиление проёмов</p>
+                <button class="order-btn">Заказать</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider-bottom">
+            <div class="slider-pagination">
+              <div class="swiper-pagination"></div>
+            </div>
+            <div class="slider-navigation">
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-button-next"></div>
+            </div>
+          </div>
+        </div>
+
+        <video
+          src="media/background-ready.mp4"
+          class="video-background"
+          id="video1"
+          muted
+          loop
+          playsinline
+        ></video>
+        <video
+          src="media/background-2-ready.mp4"
+          class="video-background"
+          id="video2"
+          muted
+          loop
+          playsinline
+          style="display: none"
+        ></video>
+      </hero-sector>
+    </section>
+
+    <benefits-sector>
+      <div class="benefits">
+        <h2>6 причин почему выбирают нас</h2>
+
+        <div class="benefits-grid">
+          <!-- Карточка 1 -->
+          <div class="benefit-card">
+            <span class="benefit-number">5+</span>
+            <p class="benefit-text">
+              Лет безупречной работы на рынке алмазного бурения
+            </p>
+          </div>
+
+          <!-- Карточка 2 -->
+          <div class="benefit-card">
+            <span class="benefit-number">5000+</span>
+            <p class="benefit-text">
+              Успешно завершенных проектов различной сложности
+            </p>
+          </div>
+
+          <!-- Карточка 3 -->
+          <div class="benefit-card">
+            <span class="benefit-number">24</span>
+            <p class="benefit-text">
+              Часа доступности наших специалистов для срочных заказов
+            </p>
+          </div>
+
+          <!-- Карточка 4 -->
+          <div class="benefit-card">
+            <span class="benefit-number">2000+</span>
+            <p class="benefit-text">Довольных клиентов по всему СПБ и ЛО</p>
+          </div>
+
+          <!-- Карточка 5 - акционная -->
+          <div class="benefit-card">
+            <div class="discount-badge">СКИДКА</div>
+            <span class="benefit-number">10%</span>
+            <p class="benefit-text">На первый заказ</p>
+          </div>
+
+          <!-- Карточка 6 - акционная -->
+          <div class="benefit-card">
+            <div class="discount-badge">СКИДКА</div>
+            <span class="benefit-number">50%</span>
+            <p class="benefit-text">Чем больше отверстий, тем приятнее цена</p>
+          </div>
+        </div>
+      </div>
+    </benefits-sector>
+
+    <section id="process">
+      <process-sector>
+        <div class="process-container">
+          <h2 class="process-title">Как мы работаем</h2>
+
+          <div class="road-map">
+            <div class="road-line"></div>
+
+            <div class="road-steps">
+              <!-- Шаг 1 -->
+              <div class="road-step">
+                <div class="step-marker">
+                  <span class="step-number">1</span>
+                </div>
+                <div class="step-content">
+                  <h3 class="step-title">Заявка</h3>
+                  <p class="step-description">
+                    Оставляете заявку на сайте или по телефону
+                  </p>
+                </div>
+              </div>
+
+              <!-- Шаг 2 -->
+              <div class="road-step">
+                <div class="step-marker">
+                  <span class="step-number">2</span>
+                </div>
+                <div class="step-content">
+                  <h3 class="step-title">Расчёт стоимости</h3>
+                  <p class="step-description">
+                    Составляем детальную смету и согласовываем с вами
+                  </p>
+                </div>
+              </div>
+
+              <!-- Шаг 3 -->
+              <div class="road-step">
+                <div class="step-marker">
+                  <span class="step-number">3</span>
+                </div>
+                <div class="step-content">
+                  <h3 class="step-title">Выезд специалиста</h3>
+                  <p class="step-description">
+                    Бесплатный выезд инженера на объект в течение 24 часов
+                  </p>
+                </div>
+              </div>
+
+              <!-- Шаг 4 -->
+              <div class="road-step">
+                <div class="step-marker">
+                  <span class="step-number">4</span>
+                </div>
+                <div class="step-content">
+                  <h3 class="step-title">Выполнение работ</h3>
+                  <p class="step-description">
+                    Проводим работы в согласованные сроки с соблюдением всех
+                    стандартов
+                  </p>
+                </div>
+              </div>
+
+              <!-- Шаг 5 -->
+              <div class="road-step">
+                <div class="step-marker">
+                  <span class="step-number">5</span>
+                </div>
+                <div class="step-content">
+                  <h3 class="step-title">Сдача объекта</h3>
+                  <p class="step-description">
+                    Убираем после себя мусор и сдаем работу "под ключ"
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </process-sector>
+    </section>
+
+    <section id="calculator">
+      <calculator-sector>
+        <div class="calculator-container">
+          <h2 class="calculator-title">Калькулятор стоимости услуг</h2>
+
+          <div class="calculator-progress">
+            <div class="progress-step active">
+              <div class="progress-number">1</div>
+              <div class="progress-label">Тип работ</div>
+            </div>
+            <div class="progress-step">
+              <div class="progress-number">2</div>
+              <div class="progress-label">Материал</div>
+            </div>
+            <div class="progress-step">
+              <div class="progress-number">3</div>
+              <div class="progress-label">Способ</div>
+            </div>
+            <div class="progress-step">
+              <div class="progress-number">4</div>
+              <div class="progress-label">Параметры</div>
+            </div>
+            <div class="progress-step">
+              <div class="progress-number">5</div>
+              <div class="progress-label">Коэффициенты</div>
+            </div>
+            <div class="progress-step">
+              <div class="progress-number">6</div>
+              <div class="progress-label">Контакты</div>
+            </div>
+            <div class="progress-step">
+              <div class="progress-number">7</div>
+              <div class="progress-label">Отправка</div>
+            </div>
+          </div>
+
+          <div class="calculator-form">
+            <!-- Step 1: Work Type -->
+            <div class="form-step active">
+              <h3 class="step-title">Какой вид работ вам требуется?</h3>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="workType"
+                    value="Сухое алмазное бурение"
+                  />
+                  <span>Сухое алмазное бурение</span>
+                </label>
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="workType"
+                    value="Мокрое алмазное бурение"
+                  />
+                  <span>Мокрое алмазное бурение</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="workType" value="Алмазная резка" />
+                  <span>Алмазная резка</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 2: Material -->
+            <div class="form-step">
+              <h3 class="step-title">С каким материалом?</h3>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="material" value="Железобетон" />
+                  <span>Железобетон</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="material" value="Бетон" />
+                  <span>Бетон</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="material" value="Кирпич" />
+                  <span>Кирпич</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="material" value="Газобетон" />
+                  <span>Газобетон</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="material" value="Дерево" />
+                  <span>Дерево</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="material" value="Другое" />
+                  <span>Другое</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 3: Work Method (динамически меняется) -->
+            <div class="form-step" id="workMethodStep">
+              <h3 class="step-title">Как выполнять работы?</h3>
+              <div class="radio-group">
+                <!-- Контент подгружается динамически -->
+              </div>
+            </div>
+
+            <!-- Step 4: Parameters (динамически меняется) -->
+            <div class="form-step" id="parametersStep">
+              <h3 class="step-title">Параметры работ</h3>
+              <!-- Контент подгружается динамически -->
+            </div>
+
+            <!-- Step 5: Coefficients -->
+            <div class="form-step">
+              <h3 class="step-title">Повышающие коэффициенты</h3>
+              <div class="checkbox-group">
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="coefficients"
+                    value="Повышенная армированность"
+                  />
+                  <span>Повышенная армированность</span>
+                </label>
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="coefficients"
+                    value="Выше 1,8 метра"
+                  />
+                  <span>Работа на высоте выше 1,8м</span>
+                </label>
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="coefficients"
+                    value="Под углом"
+                  />
+                  <span>Бурение/резка под углом</span>
+                </label>
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="coefficients"
+                    value="Толщина более 40 см"
+                  />
+                  <span>Толщина более 40 см</span>
+                </label>
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="coefficients"
+                    value="Температура ниже +5°C"
+                  />
+                  <span>Работа при температуре ниже +5°C</span>
+                </label>
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="coefficients"
+                    value="Отсутствие воды"
+                  />
+                  <span>Отсутствие воды на объекте</span>
+                </label>
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="coefficients"
+                    value="Повышенная плотность"
+                  />
+                  <span>Высокая плотность материала</span>
+                </label>
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="coefficients"
+                    value="Ночное время"
+                  />
+                  <span>Работа в ночное время</span>
+                </label>
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="coefficients"
+                    value="Чистовое бурение"
+                  />
+                  <span>Чистовое бурение</span>
+                </label>
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="coefficients"
+                    value="Усиление проёма"
+                  />
+                  <span>Усиление проёма после алмазной резки</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 6: Contacts -->
+            <div class="form-step">
+              <h3 class="step-title">Контактная информация</h3>
+              <div class="form-group">
+                <label class="form-label">Номер телефона:</label>
+                <div class="phone-input">
+                  <select class="phone-code-select" id="phoneCode">
+                    <option value="+7" selected>+7 (RU)</option>
+                    <option value="+375">+375 (BY)</option>
+                    <option value="+380">+380 (UA)</option>
+                    <option value="+77">+77 (KZ)</option>
+                    <option value="+1">+1 (US/CA)</option>
+                    <option value="+44">+44 (UK)</option>
+                    <option value="+49">+49 (DE)</option>
+                    <option value="+33">+33 (FR)</option>
+                    <option value="+39">+39 (IT)</option>
+                    <option value="+34">+34 (ES)</option>
+                    <option value="+81">+81 (JP)</option>
+                    <option value="+86">+86 (CN)</option>
+                    <option value="+91">+91 (IN)</option>
+                    <option value="+61">+61 (AU)</option>
+                    <option value="+55">+55 (BR)</option>
+                    <!-- Добавьте другие страны по необходимости -->
+                  </select>
+                  <input
+                    type="tel"
+                    id="phoneNumber"
+                    class="contact-input phone-number"
+                    placeholder="999 123 45 67"
+                    pattern="[0-9]{10}"
+                    title="Введите 10 цифр номера"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Имя (необязательно):</label>
+                <input
+                  type="text"
+                  id="userName"
+                  class="contact-input"
+                  placeholder="Ваше имя"
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Точный адрес проведения работ:</label>
+                <input
+                  type="text"
+                  id="userAddress"
+                  class="contact-input"
+                  placeholder="Город, улица, дом"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="form-navigation">
+              <button class="nav-btn next" data-action="next">Далее</button>
+            </div>
+          </div>
+        </div>
+      </calculator-sector>
+    </section>
+
+    <section id="about">
+      <about-sector>
+        <div class="about-container">
+          <h2 class="about-title">О компании</h2>
+
+          <div class="about-content">
+            <div class="about-text">
+              <p>
+                Мы специализируемся на алмазном бурении и резке бетона с 2020
+                года. Наша команда — это опытные специалисты с профессиональным
+                оборудованием европейского качества.
+              </p>
+
+              <p>
+                Каждый проект мы выполняем с максимальной точностью и вниманием
+                к деталям, обеспечивая минимальный уровень шума и пыли при
+                работе.
+              </p>
+
+              <p>
+                Компания осуществляет работы на территории Санкт-Петербурга и
+                Ленинградской области. По индивидуальному запросу возможен выезд
+                в другие регионы, включая Москву и Республику Карелия.
+              </p>
+
+              <div class="about-highlights">
+                <div class="highlight-item">
+                  <div class="highlight-icon">
+                    <i class="fas fa-award"></i>
+                  </div>
+                  <div class="highlight-text">
+                    5+ лет опыта в алмазном бурении
+                  </div>
+                </div>
+
+                <div class="highlight-item">
+                  <div class="highlight-icon">
+                    <i class="fas fa-tools"></i>
+                  </div>
+                  <div class="highlight-text">Европейское оборудование</div>
+                </div>
+
+                <div class="highlight-item">
+                  <div class="highlight-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                  </div>
+                  <div class="highlight-text">
+                    Работаем по всему Санкт-Петербургу и ЛО
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-image">
+              <div class="image-frame">
+                <img
+                  src="img/diploma.png"
+                  alt="Диплом компании Кристалл БурСервис"
+                  class="diploma-image"
+                />
+              </div>
+              <div class="about-badge">
+                <span class="badge-text">С 2020 года</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </about-sector>
+    </section>
+
+    <section id="portfolio">
+      <portfolio-sector>
+        <div class="portfolio-container">
+          <h2 class="portfolio-title">Наши работы</h2>
+
+          <div class="portfolio-filters">
+            <button class="filter-btn active" data-filter="all">
+              Все работы
+            </button>
+            <button class="filter-btn" data-filter="drilling">
+              Алмазное бурение
+            </button>
+            <button class="filter-btn" data-filter="cutting">
+              Алмазная резка
+            </button>
+          </div>
+
+          <div class="portfolio-slider swiper">
+            <div class="swiper-wrapper">
+
+              <!-- Алмазное бурение - пример видео -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <video
+                    class="portfolio-video"
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                  >
+                    <source
+                      src="media/бурениебезмата.mp4"
+                      type="video/mp4"
+                    />
+                    <!-- Фолбэк изображение на случай, если видео не загрузится -->
+                    <img
+                      src="img/portfolio/drilling1.jpg"
+                      alt="Алмазное бурение"
+                    />
+                  </video>
+                  <div class="portfolio-overlay">
+                    <button class="portfolio-play-btn">
+                      <i class="fas fa-play"></i>
+                    </button>
+                    <a
+                      href="media\бурениебезмата.mp4"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение видео</div>
+                  <div class="portfolio-description">
+                    Процесс бурения отверстия
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 600мм</span>
+                    <span class="portfolio-detail">Глубина: 300мм</span>
+                  </div>
+                </div>
+              </div>
+
+							<!-- Алмазное бурение - пример 1 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling1.jpg"
+                    alt="Бурение проёмов"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling1.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">Создание проёма</div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Размер: 700х500мм</span>
+                    <span class="portfolio-detail">Толщина: 200мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 2 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling2.jpg"
+                    alt="Бурение проёмов"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling2.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">Создание проёма</div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Размер: 750×500мм</span>
+                    <span class="portfolio-detail">Толщина: 300мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 3 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img src="img/portfolio/drilling3.jpg" alt="Бурение 350мм" />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling3.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Бурение отверстий под коммуникации
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 350мм</span>
+                    <span class="portfolio-detail">Толщина 250мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 4 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling4.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling4.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Чистовое бурение отверстий
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 130мм</span>
+                    <span class="portfolio-detail">Глубина: 700мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 5 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling5.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling5.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Бурение отверстий в бетонном перекрытии
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 140мм</span>
+                    <span class="portfolio-detail">Глубина: 150мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 6 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling6.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling6.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Бурение отверстий под коммуникации
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 130мм</span>
+                    <span class="portfolio-detail">Глубина: 200мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 7 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling7.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling7.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Бурение отверстия на высоте >1,8м
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 320мм</span>
+                    <span class="portfolio-detail">Глубина: 350мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 8 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling8.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling8.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">Расширение отверстия</div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 600мм</span>
+                    <span class="portfolio-detail">Глубина: 250мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 9 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling9.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling9.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Бурение отверстий под вентиляцию
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 600мм</span>
+                    <span class="portfolio-detail">Глубина: 250мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 10 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling10.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling10.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Создание проёма в перекрытии
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Размер: 3100х800мм</span>
+                    <span class="portfolio-detail">Глубина: 200мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 11 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling11.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling11.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Бурение отверстий на высоте 3,5м
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 320мм</span>
+                    <span class="portfolio-detail">Глубина: 750мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 12 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling12.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling12.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Бурение отверстий в кирпичной стене
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 180мм</span>
+                    <span class="portfolio-detail">Глубина: 420мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 13 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling13.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling13.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Чистовое бурение отверстия в стене (плитка)
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 130мм</span>
+                    <span class="portfolio-detail">Глубина: 300мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 14 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling14.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling14.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Бурение отверстий на высоте 3,5м
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 200мм</span>
+                    <span class="portfolio-detail">Глубина: 300мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 15 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling15.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling15.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Чисотове бурение отверстия в стене
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 200мм</span>
+                    <span class="portfolio-detail">Глубина: 300мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 16 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling16.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling16.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Бурение отверстий на высоте 3,5м
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 320мм</span>
+                    <span class="portfolio-detail">Глубина: 700мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазное бурение - пример 17 -->
+              <div
+                class="swiper-slide portfolio-slide"
+                data-category="drilling"
+              >
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/drilling17.jpg"
+                    alt="Алмазное бурение отверстий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/drilling17.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазное бурение</div>
+                  <div class="portfolio-description">
+                    Бурение отверстий под коммуникации
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Диаметр: 130мм</span>
+                    <span class="portfolio-detail">Глубина: 350мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазная резка - пример 1 -->
+              <div class="swiper-slide portfolio-slide" data-category="cutting">
+                <div class="portfolio-image">
+                  <img src="img/portfolio/cutting1.jpg" alt="Резка проемов" />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/cutting1.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазная резка</div>
+                  <div class="portfolio-description">
+                    Создание арочного проёма с монтажом усиления
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Размер: 3000×2000мм</span>
+                    <span class="portfolio-detail">Толщина: 250мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазная резка - пример 2 -->
+              <div class="swiper-slide portfolio-slide" data-category="cutting">
+                <div class="portfolio-image">
+                  <img
+                    src="img/portfolio/cutting2.jpg"
+                    alt="Резка перекрытий"
+                  />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/cutting2.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазная резка</div>
+                  <div class="portfolio-description">
+                    Создание дверного проёма с монтажом усиления
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Размер: 2000х800мм</span>
+                    <span class="portfolio-detail">Толщина: 350мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазная резка - пример 3 -->
+              <div class="swiper-slide portfolio-slide" data-category="cutting">
+                <div class="portfolio-image">
+                  <img src="img/portfolio/cutting3.jpg" alt="Резка ниш" />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/cutting3.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазная резка</div>
+                  <div class="portfolio-description">
+                    Создание технологического проёма
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Размер: 1000×3000мм</span>
+                    <span class="portfolio-detail">Глубина: 250мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазная резка - пример 4 -->
+              <div class="swiper-slide portfolio-slide" data-category="cutting">
+                <div class="portfolio-image">
+                  <img src="img/portfolio/cutting4.jpg" alt="Резка ниш" />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/cutting4.jpg"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазная резка</div>
+                  <div class="portfolio-description">
+                    Расширение дверного проёма с монтажом усиления
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Размер: 700×500мм</span>
+                    <span class="portfolio-detail">Глубина: 250мм</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Алмазная резка - пример 5 -->
+              <div class="swiper-slide portfolio-slide" data-category="cutting">
+                <div class="portfolio-image">
+                  <img src="img/portfolio/cutting5.png" alt="Резка ниш" />
+                  <div class="portfolio-overlay">
+                    <a
+                      href="img/portfolio/cutting5.png"
+                      class="portfolio-view-btn"
+                      data-fancybox="gallery"
+                    >
+                      <i class="fas fa-search-plus"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="portfolio-info">
+                  <div class="portfolio-category">Алмазная резка</div>
+                  <div class="portfolio-description">
+                    Создание дверного проёма с монтажом усиления
+                  </div>
+                  <div class="portfolio-details">
+                    <span class="portfolio-detail">Размер: 2000×500мм</span>
+                    <span class="portfolio-detail">Глубина: 300мм</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="portfolio-navigation">
+              <div class="portfolio-prev">
+                <i class="fas fa-chevron-left"></i>
+              </div>
+              <div class="portfolio-pagination"></div>
+              <div class="portfolio-next">
+                <i class="fas fa-chevron-right"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </portfolio-sector>
+    </section>
+
+    <faq-sector>
+      <div class="faq-container">
+        <h2 class="faq-title">FAQ: ЧАСТЫЕ ВОПРОСЫ</h2>
+
+        <div class="faq-items">
+          <div class="faq-item">
+            <div class="faq-question">
+              Из чего складывается стоимость работ?
+            </div>
+            <div class="faq-answer">
+              Стоимость работ складывается из нескольких факторов: тип и толщина
+              материала, сложность и объем работ, необходимость использования
+              специального оборудования, а также дополнительные услуги (уборка,
+              вывоз мусора). Мы предоставляем детальную смету перед началом
+              работ.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              Насколько шумные работы по алмазной резке?
+            </div>
+            <div class="faq-answer">
+              Алмазная резка значительно менее шумная, чем традиционные методы.
+              Уровень шума сравним с работой бытового пылесоса. Мы используем
+              современное оборудование с шумоизоляцией, что позволяет работать
+              даже в жилых помещениях.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              Много ли строительного мусора останется после выполнения работ?
+            </div>
+            <div class="faq-answer">
+              Благодаря алмазным технологиям образуется минимальное количество
+              мусора. Мы используем профессиональные пылесосы и системы
+              подавления пыли, а также предоставляем услугу уборки после
+              завершения работ.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              В чём преимущество алмазной технологии?
+            </div>
+            <div class="faq-answer">
+              Основные преимущества: высокая точность реза, минимальный уровень
+              шума и вибраций, отсутствие пыли при использовании водяного
+              охлаждения, возможность работы в труднодоступных местах и
+              сохранение структурной целостности материала.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              В чём отличие алмазного бурения от алмазного сверления?
+            </div>
+            <div class="faq-answer">
+              Алмазное бурение обычно относится к созданию отверстий большого
+              диаметра (от 32 мм), в то время как алмазное сверление
+              используется для отверстий меньшего диаметра. Оба метода
+              используют алмазный инструмент, но различаются по применяемому
+              оборудованию и технике.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              Можно ли резать проемы в квартирах с ремонтом и отделкой?
+            </div>
+            <div class="faq-answer">
+              Да, мы специализируемся на работе в помещениях с готовой отделкой.
+              Используем защитные материалы для сохранения интерьера, системы
+              пылеподавления и работаем аккуратно, чтобы не повредить
+              существующий ремонт.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              На какую максимальную глубину можно резать перекрытия?
+            </div>
+            <div class="faq-answer">
+              Мы можем резать перекрытия толщиной до 500 мм. Для более толстых
+              конструкций применяем специальное оборудование и технологии.
+              Точная максимальная глубина зависит от конкретного оборудования и
+              типа материала.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-pattern"></div>
+      </div>
+    </faq-sector>
+
+    <section id="contacts">
+      <contacts-sector>
+        <div class="contacts-container">
+          <h2 class="contacts-title">Контакты</h2>
+
+          <div class="contacts-content">
+            <div class="contacts-info">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>Адрес</h3>
+                  <a href="https://yandex.ru/maps/-/CLEBuA62"
+                    >Санкт-Петербург, ул. Тельмана, д.22</a
+                  >
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>Телефон</h3>
+                  <a href="tel:+79990266696">+7 (999) 026-66-96</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>Email</h3>
+                  <a href="mailto:kbs-spb25@mail.ru">kbs-spb25@mail.ru</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>График работы</h3>
+                  <p>Пн-Вс: 8:00-21:00</p>
+                </div>
+              </div>
+
+              <div class="social-links">
+                <h3>Свяжитесь с нами</h3>
+                <div class="social-icons">
+                  <a
+                    href="https://wa.me/79990266696"
+                    class="social-link whatsapp"
+                    target="_blank"
+                  >
+                    <i class="fab fa-whatsapp"></i>
+                  </a>
+                  <a
+                    href="https://t.me/+79990266696"
+                    class="social-link telegram"
+                    target="_blank"
+                  >
+                    <i class="fab fa-telegram"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contacts-map">
+              <div id="yandex-map" style="width: 100%; height: 100%">
+                <script
+                  type="text/javascript"
+                  charset="utf-8"
+                  async
+                  src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Ae327e7c69b813ab937f01de9d7274207d007ea51d249f084f21f125e1d05e05c&amp;width=1280&amp;height=720&amp;lang=ru_RU&amp;scroll=true"
+                ></script>
+              </div>
+            </div>
+          </div>
+        </div>
+      </contacts-sector>
+    </section>
+
+    <footer-sector>
+      <div class="footer-container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="footer-logo">
+              <p>КРИСТАЛЛ</p>
+              <img src="img/logo.png" alt="Логотип Кристалл БурСервис" />
+              <p>БУРСЕРВИС</p>
+            </div>
+            <p class="footer-description">
+              Профессиональное алмазное бурение и резка бетона в
+              Санкт-Петербурге и Ленинградской области
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h3>Услуги</h3>
+            <ul class="footer-links">
+              <li><a href="#">Мокрое алмазное бурение</a></li>
+              <li><a href="#">Сухое алмазное бурение</a></li>
+              <li><a href="#">Алмазная резка</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h3>Контакты</h3>
+            <div class="footer-contact">
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <a href="tel:+79990266696">+7 (999) 026-66-96</a>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:kbs-spb25@mail.ru">kbs-spb25@mail.ru</a>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <a href="https://yandex.ru/maps/-/CLEBuA62"
+                  >Санкт-Петербург, ул. Тельмана, д.22</a
+                >
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <span>Пн-Вс: 8:00-21:00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h3>Мы в соцсетях</h3>
+            <div class="social-links">
+              <a
+                href="https://wa.me/79990266696"
+                class="social-link whatsapp"
+                target="_blank"
+              >
+                <i class="fab fa-whatsapp"></i>
+              </a>
+              <a
+                href="https://t.me/+79990266696"
+                class="social-link telegram"
+                target="_blank"
+              >
+                <i class="fab fa-telegram"></i>
+              </a>
+              <div class="footer-badge">
+                <i class="fas fa-award"></i>
+                <span>Работаем с 2020 года</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-bottom-content">
+            <p>
+              &copy; 2025 Кристалл БурСервис. Все права защищены. Developed by
+              Alista Group.
+            </p>
+            <div class="footer-legal">
+              <a href="privacy-policy.html">Политика конфиденциальности</a>
+              <a href="terms-of-service.html">Пользовательское соглашение</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer-sector>
+  </body>
+</html>

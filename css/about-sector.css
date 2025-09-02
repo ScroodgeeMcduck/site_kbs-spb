@@ -1,0 +1,230 @@
+/* About Section Styles */
+about-sector {
+  display: block;
+  background-color: var(--bg-secondary);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-container {
+  max-width: max-content;
+  margin: 0 auto;
+  padding: 0 20px;
+  padding-left: 80px;
+  padding-right: 80px;
+  position: relative;
+  z-index: 2;
+}
+
+.about-title {
+  text-align: center;
+  font-size: calc(var(--index) * 2.5);
+  color: var(--accent-color);
+  margin-bottom: 60px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 300;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.about-title.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-text {
+  color: var(--text-primary);
+}
+
+.about-text p {
+  font-size: 21px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 0.8s ease;
+}
+
+.about-text p.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.about-highlights {
+  margin-top: 40px;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: all 0.8s ease;
+}
+
+.highlight-item.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.highlight-icon {
+  width: 50px;
+  height: 50px;
+  background: var(--accent-gradient);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+/* Альтернатива: SVG иконки вместо Font Awesome */
+.highlight-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: var(--bg-secondary);
+}
+
+.highlight-text {
+  font-size: 19px;
+  color: var(--text-primary);
+}
+
+.about-image {
+  position: relative;
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 0.8s ease;
+}
+
+.about-image.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.image-frame {
+  position: relative;
+  border: 3px solid var(--accent-color);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px var(--shadow-color);
+  padding: 15px;
+  background: var(--card-bg);
+}
+
+.image-frame::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  right: -10px;
+  bottom: -10px;
+  border: 2px solid var(--border-color);
+  border-radius: 15px;
+  z-index: -1;
+}
+
+.diploma-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.about-badge {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background: var(--accent-gradient);
+  color: var(--bg-secondary);
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+  box-shadow: 0 10px 30px var(--shadow-color);
+  z-index: 3;
+}
+
+.badge-text {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-image {
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  about-sector {
+    padding: 60px 0;
+  }
+
+  .about-title {
+    font-size: calc(var(--index) * 2);
+    margin-bottom: 40px;
+  }
+
+  .about-text p {
+    font-size: 16px;
+  }
+
+  .about-badge {
+    padding: 10px 15px;
+    font-size: 14px;
+    bottom: -15px;
+    right: -15px;
+  }
+
+  .badge-text {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-title {
+    font-size: calc(var(--index) * 1.8);
+  }
+
+  .highlight-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .highlight-icon {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+
+  .about-badge {
+    position: relative;
+    bottom: 0;
+    right: 0;
+    margin-top: 20px;
+    display: inline-block;
+  }
+
+  .badge-text {
+    font-size: 12px;
+  }
+}

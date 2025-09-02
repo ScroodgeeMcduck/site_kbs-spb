@@ -1,0 +1,365 @@
+/* Process Section Styles - Vertical Road Map */
+process-sector {
+  display: block;
+  background-color: var(--bg-primary);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.process-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.process-title {
+  text-align: center;
+  font-size: calc(var(--index) * 2.5);
+  color: var(--text-primary);
+  margin-bottom: 80px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 300;
+}
+
+/* Vertical Road Map Styles */
+.road-map {
+  position: relative;
+  padding: 60px 0;
+  min-height: 800px;
+}
+
+.road-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  background: var(--bg-tertiary);
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.road-line::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -2px;
+  right: -2px;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    var(--accent-color) 50%,
+    transparent 100%
+  );
+  animation: lineGlow 3s ease-in-out infinite;
+}
+
+.road-steps {
+  position: relative;
+  z-index: 2;
+}
+
+.road-step {
+  position: relative;
+  margin-bottom: 80px;
+  width: 45%;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.road-step.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Чередование сторон */
+.road-step:nth-child(odd) {
+  margin-left: 0;
+  margin-right: auto;
+  text-align: right;
+  padding-right: 80px;
+}
+
+.road-step:nth-child(even) {
+  margin-left: auto;
+  margin-right: 0;
+  text-align: left;
+  padding-left: 80px;
+}
+
+.step-marker {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: var(--accent-gradient);
+  border-radius: 50%;
+  z-index: 3;
+  border: 4px solid var(--bg-primary);
+  box-shadow: 0 0 0 3px var(--accent-color), 0 5px 20px rgba(201, 168, 107, 0.4);
+  transition: all 0.4s ease;
+}
+
+/* Позиционирование маркеров */
+.road-step:nth-child(odd) .step-marker {
+  right: -30px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.road-step:nth-child(even) .step-marker {
+  left: -30px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.step-marker::before {
+  content: "";
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border: 2px solid var(--border-color);
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ИСПРАВЛЕНИЕ: Абсолютное позиционирование номера ВНУТРИ круга */
+.step-number {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--bg-primary);
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+  z-index: 4;
+}
+
+.step-content {
+  position: relative;
+  padding-top: 5px;
+  padding: 5px 5px;
+}
+
+.step-title {
+  font-size: 23px;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 0;
+  line-height: 1.2;
+  padding: 5px 5px;
+}
+
+.step-description {
+  font-size: 19px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Для нечетных элементов (правая сторона) */
+.road-step:nth-child(odd) .step-content {
+  margin-right: -10px;
+}
+
+.road-step:nth-child(odd) .step-title {
+  margin-right: -5px;
+  text-align: right;
+}
+
+/* Для четных элементов (левая сторона) */
+.road-step:nth-child(even) .step-content {
+  margin-left: -10px;
+}
+
+.road-step:nth-child(even) .step-title {
+  margin-left: -5px;
+  text-align: left;
+}
+
+/* Анимации */
+@keyframes pulse {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.1);
+    opacity: 0.7;
+  }
+}
+
+@keyframes lineGlow {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(-50%);
+  }
+  50% {
+    transform: translateY(-60%);
+  }
+}
+
+.step-marker {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Hover Effects */
+.road-step:hover .step-marker {
+  transform: translateY(-50%) scale(1.15);
+  box-shadow: 0 0 0 4px var(--accent-color), 0 8px 30px rgba(201, 168, 107, 0.6);
+}
+
+.road-step:hover .step-title {
+  color: var(--accent-color);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .road-step {
+    width: 40%;
+  }
+
+  .road-step:nth-child(odd) {
+    padding-right: 60px;
+  }
+
+  .road-step:nth-child(even) {
+    padding-left: 60px;
+  }
+
+  .road-step:nth-child(odd) .step-content {
+    margin-right: -30px;
+  }
+
+  .road-step:nth-child(odd) .step-title {
+    margin-right: -20px;
+  }
+
+  .road-step:nth-child(even) .step-content {
+    margin-left: -30px;
+  }
+
+  .road-step:nth-child(even) .step-title {
+    margin-left: -20px;
+  }
+}
+
+@media (max-width: 768px) {
+  process-sector {
+    padding: 60px 0;
+  }
+
+  .road-map {
+    min-height: auto;
+  }
+
+  .road-line {
+    left: 30px;
+  }
+
+  .road-step {
+    width: 80%;
+    margin-left: 60px !important;
+    margin-right: 0 !important;
+    text-align: left !important;
+    padding-left: 60px !important;
+    padding-right: 0 !important;
+  }
+
+  .road-step:nth-child(odd) .step-marker,
+  .road-step:nth-child(even) .step-marker {
+    left: -45px;
+    right: auto;
+  }
+
+  .process-title {
+    font-size: calc(var(--index) * 2);
+    margin-bottom: 50px;
+  }
+
+  .step-marker {
+    width: 50px;
+    height: 50px;
+  }
+
+  .step-number {
+    font-size: 18px;
+  }
+
+  .step-title {
+    font-size: 18px;
+  }
+
+  .step-description {
+    font-size: 14px;
+  }
+
+  /* Убираем смещения для мобильной версии */
+  .road-step:nth-child(odd) .step-content,
+  .road-step:nth-child(even) .step-content {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .road-step:nth-child(odd) .step-title,
+  .road-step:nth-child(even) .step-title {
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .process-title {
+    font-size: calc(var(--index) * 1.8);
+  }
+
+  .road-step {
+    width: 90%;
+    margin-left: 40px !important;
+    padding-left: 40px !important;
+  }
+
+  .step-marker {
+    width: 40px;
+    height: 40px;
+    left: -35px !important;
+  }
+
+  .step-number {
+    font-size: 16px;
+  }
+
+  .step-title {
+    font-size: 16px;
+  }
+
+  .step-description {
+    font-size: 13px;
+  }
+}

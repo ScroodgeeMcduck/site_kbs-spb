@@ -1,0 +1,492 @@
+/* Portfolio Section Styles */
+portfolio-sector {
+  display: block;
+  background-color: var(--bg-secondary);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-container {
+  max-width: 1900px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.portfolio-title {
+  text-align: center;
+  font-size: calc(var(--index) * 2.5);
+  color: var(--accent-color);
+  margin-bottom: 60px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 300;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.portfolio-title.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.portfolio-filters {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 12px 25px;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 25px;
+  color: var(--text-primary);
+  cursor: pointer;
+  font-weight: 500;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--accent-gradient);
+  border-color: var(--accent-color);
+  color: var(--bg-secondary);
+  transform: translateY(-2px);
+}
+
+.portfolio-slider {
+  position: relative;
+  padding: 0 60px;
+}
+
+.portfolio-slide {
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.5s ease;
+  opacity: 0;
+  transform: scale(0.95);
+}
+
+.portfolio-slide.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.portfolio-slide:hover {
+  border-color: var(--accent-color);
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 40px var(--shadow-color);
+}
+
+.portfolio-image {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.portfolio-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.portfolio-slide:hover .portfolio-image img {
+  transform: scale(1.1);
+}
+
+.portfolio-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 42, 44, 0.1) 0%,
+    rgba(8, 42, 44, 0.8) 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.portfolio-slide:hover .portfolio-overlay {
+  opacity: 1;
+}
+
+.portfolio-view-btn {
+  width: 50px;
+  height: 50px;
+  background: var(--accent-gradient);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bg-secondary);
+  text-decoration: none;
+  font-size: 20px;
+  transform: scale(0.8);
+  transition: all 0.3s ease;
+}
+
+.portfolio-view-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px var(--shadow-color);
+}
+
+.portfolio-info {
+  padding: 25px;
+}
+
+.portfolio-category {
+  font-size: 14px;
+  color: var(--accent-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.portfolio-description {
+  font-size: 18px;
+  color: var(--text-primary);
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.portfolio-details {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.portfolio-detail {
+  background: rgba(201, 168, 107, 0.1);
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  color: var(--accent-color);
+  border: 1px solid var(--border-color);
+}
+
+/* Slider Navigation */
+.portfolio-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 40px;
+  transition: opacity 0.3s ease;
+}
+
+.portfolio-prev,
+.portfolio-next {
+  width: 50px;
+  height: 50px;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-color);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 18px;
+}
+
+.portfolio-prev:hover,
+.portfolio-next:hover {
+  background: var(--accent-gradient);
+  border-color: var(--accent-color);
+  color: var(--bg-secondary);
+  transform: translateY(-2px);
+}
+
+.portfolio-pagination {
+  display: flex;
+  gap: 10px;
+}
+
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background: var(--accent-color);
+  transform: scale(1.2);
+}
+
+.portfolio-lightbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-content {
+  position: relative;
+  text-align: center;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: var(--accent-color);
+  border: none;
+  color: var(--bg-secondary);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10001;
+  transition: all 0.3s ease;
+}
+
+.lightbox-close:hover {
+  transform: scale(1.1);
+  background: var(--accent-color-dark);
+}
+
+/* Стили для видео в портфолио */
+.portfolio-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  background-color: #000;
+}
+
+.portfolio-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  height: 60px;
+  background: var(--accent-gradient);
+  border: none;
+  border-radius: 50%;
+  color: var(--bg-secondary);
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  opacity: 0.9;
+}
+
+.portfolio-play-btn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  opacity: 1;
+}
+
+.portfolio-play-btn.playing {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.portfolio-play-btn .fa-play {
+  margin-left: 3px;
+}
+
+/* Состояния при наведении на видео */
+.portfolio-slide:hover .portfolio-play-btn {
+  opacity: 1;
+}
+
+/* Индикатор что это видео */
+.portfolio-video-indicator {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(201, 168, 107, 0.9);
+  color: var(--bg-secondary);
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  z-index: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .portfolio-image {
+    height: 250px;
+  }
+
+  .portfolio-info {
+    padding: 20px;
+  }
+
+  .portfolio-description {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  portfolio-sector {
+    padding: 60px 0;
+  }
+
+  .portfolio-title {
+    font-size: calc(var(--index) * 2);
+    margin-bottom: 40px;
+  }
+
+  .portfolio-filters {
+    gap: 10px;
+  }
+
+  .filter-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .portfolio-slider {
+    padding: 0 40px;
+  }
+
+  .portfolio-image {
+    height: 200px;
+  }
+
+  .portfolio-navigation {
+    margin-top: 30px;
+		gap: 150px;
+  }
+
+  .lightbox-close {
+    top: 10px;
+    right: 10px;
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+  }
+
+  .lightbox-content {
+    max-width: 95%;
+  }
+
+  .portfolio-pagination {
+  display: none !important;
+  }
+
+	  .portfolio-play-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 16px;
+  }
+  
+  .portfolio-video-indicator {
+    top: 10px;
+    right: 10px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-title {
+    font-size: calc(var(--index) * 1.8);
+  }
+
+	  .portfolio-pagination {
+    display: none !important;
+  }
+
+  .portfolio-filters {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .filter-btn {
+    width: 100%;
+    max-width: 250px;
+    text-align: center;
+  }
+
+  .portfolio-slider {
+    padding: 0 20px;
+  }
+
+  .portfolio-image {
+    height: 180px;
+  }
+
+  .portfolio-info {
+    padding: 15px;
+  }
+
+  .portfolio-description {
+    font-size: 14px;
+  }
+
+  .portfolio-details {
+    gap: 8px;
+  }
+
+  .portfolio-detail {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+  .portfolio-prev,
+  .portfolio-next {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .lightbox-close {
+    top: 10px;
+    right: 10px;
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+  }
+
+  .lightbox-content {
+    max-width: 95%;
+  }
+
+	  .portfolio-navigation {
+    gap: 150px; /* Увеличиваем расстояние между кнопками */
+  }
+
+	  .portfolio-play-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 16px;
+  }
+  
+  .portfolio-video-indicator {
+    top: 10px;
+    right: 10px;
+    font-size: 10px;
+  }
+}
